@@ -1,7 +1,7 @@
 ## PR Summary
 <!-- Briefly describe what this PR implements -->
 
-Closes #<issue_number>
+Issue: #<issue_number>
 
 ## Contributor Info
 - **Name:**
