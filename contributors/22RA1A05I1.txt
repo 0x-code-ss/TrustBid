@@ -1,0 +1,7 @@
+Name: Pottabathini Vithesh
+College: Kommuri Pratap Reddy Institute of Technology
+Roll Number: 22RA1A05I1
+Branch: Computer Science and Engineering (CSE)
+Year: 2026
+GitHub Username: PVithesh
+One Line About Yourself: Java Full Stack and web developer excited to contribute to OpenCode '26.
