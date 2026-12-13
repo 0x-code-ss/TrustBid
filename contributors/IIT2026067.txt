@@ -1,0 +1,7 @@
+Name: Aryan Kumar
+College: IIIT Allahabad
+Roll Number: IIT2026067
+Branch: Information Technology
+Year: 1st Year
+GitHub Username: AryanKumar269
+One Line About Yourself: First-year IT undergrad at IIIT Allahabad exploring open-source development, algorithms, and system design.
