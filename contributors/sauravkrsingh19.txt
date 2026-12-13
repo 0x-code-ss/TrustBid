@@ -1,0 +1,7 @@
+Name: Saurav Kumar Singh
+College: KIIT
+Roll Number: sauravkrsingh19
+Branch: Computer Science and Engineering
+Year: Undergraduate
+GitHub Username: sauravkrsingh19
+One Line About Yourself: B.Tech CSE student learning open source through OpenCode'26.
