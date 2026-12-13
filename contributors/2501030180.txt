@@ -1,0 +1,7 @@
+Name: Aman Kumar
+College: PW Institute of Innovation
+Roll Number: 2501030180
+Branch: Computer Science and Engineering
+Year: 2nd
+GitHub Username: aman13-oss
+One Line About Yourself: AI/ML enthusiast and open-source contributor.
