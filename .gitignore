@@ -22,3 +22,8 @@ frontend/.vite/
 npm-debug.log*
 .DS_Store
 Thumbs.db
+node_modules/
+.env
+dist/
+contracts/artifacts/
+contracts/cache/

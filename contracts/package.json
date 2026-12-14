@@ -1,7 +1,7 @@
 {
   "name": "trustbid-contracts",
   "version": "0.1.0",
-  "description": "TrustBid Smart Contracts — Commit-Reveal Auction, Escrow, AssetNFT, and Jury DisputeDAO",
+  "private": true,
   "scripts": {
     "compile": "hardhat compile",
     "test": "hardhat test",
@@ -11,10 +11,10 @@
   },
   "devDependencies": {
     "@nomicfoundation/hardhat-toolbox": "^5.0.0",
-    "dotenv": "^16.4.5",
-    "hardhat": "^2.22.0"
+    "dotenv": "^16.6.1",
+    "hardhat": "^2.30.0"
   },
   "dependencies": {
-    "@openzeppelin/contracts": "^5.0.2"
+    "@openzeppelin/contracts": "^5.6.1"
   }
 }
