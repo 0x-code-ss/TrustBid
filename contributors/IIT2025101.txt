@@ -1,0 +1,7 @@
+Name: Jatin
+College: IIIT Allahabad
+Roll Number: IIT2025101
+Branch: Information Technology
+Year: 2nd Year
+GitHub Username: thenix09
+One Line About Yourself: Passionate about AI, technology and open-source development.
