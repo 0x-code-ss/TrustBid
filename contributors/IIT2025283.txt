@@ -1,0 +1,7 @@
+Name: Pranshu Sethi
+College: IIIT Allahabad
+Roll Number: IIT2025283
+Branch: IT
+Year: 2nd
+GitHub Username: iampranshusethi
+One Line About Yourself: 2nd-year IT student at IIIT Allahabad, curious about how blockchain can replace trust with code.
