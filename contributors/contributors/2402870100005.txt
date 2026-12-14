@@ -1,0 +1,8 @@
+Name: Akshat Dubey
+College: Naraina College of Engineering and Technology(AKTU)
+Roll Number: 2402870100005
+Branch: Computer Science and Engineering
+Year: 3rd Year
+GitHub Username: dubeyakshat2511-beep
+One Line About Yourself: 3rd-year B.Tech CS student building Python/FastAPI backends, C++ systems, computer vision tools,
+and grounded GenAI applications.
