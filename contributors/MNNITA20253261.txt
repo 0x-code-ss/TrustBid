@@ -1,0 +1,7 @@
+Name: Shashwat Kushwaha
+College: MNNIT Allahabad
+Roll Number: 20253261
+Branch: CSE
+Year: 2nd Year
+GitHub Username: SHASHWAT2208
+One Line About Yourself: Interested in CP, software development, open-source contributions and little bit of Game Dev.
