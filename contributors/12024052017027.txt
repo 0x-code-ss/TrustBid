@@ -1,0 +1,7 @@
+Name: Rwitabrato Hanpal
+College: Institute of Engineering and Management, Kolkata
+Roll Number: 10
+Branch: CSE(IOTCSBT)
+Year: 3rd
+GitHub Username: GhostisLive
+One Line About Yourself: Third-year CSE student at IEM Salt Lake, passionate about software development, AI/ML, IoT, and cybersecurity, focused on building innovative, real-world technology solutions.
