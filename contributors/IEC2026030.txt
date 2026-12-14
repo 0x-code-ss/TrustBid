@@ -1,0 +1,7 @@
+Name: Aaryan
+College: IIIT Allahabad
+Roll Number: IEC2026030
+Branch: ECE
+Year: 1st Year
+GitHub Username: iec-glitch
+One Line About Yourself: First-year ECE undergrad into competitive programming and math, curious about how systems work.
