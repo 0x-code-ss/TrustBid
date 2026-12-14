@@ -1,0 +1,7 @@
+Name: Kushagra Raghuvanshi
+College: IIIT Allahabad
+Roll Number: IIT2025036
+Branch: Information Technology
+Year: 2nd Year
+GitHub Username: Taskmaster-afk
+One Line About Yourself: Competitive programmer and open-source enthusiast interested in systems and full-stack development.
