@@ -1,8 +1,7 @@
 require("@nomicfoundation/hardhat-toolbox");
 require("dotenv").config();
 
-const SEPOLIA_RPC_URL = process.env.SEPOLIA_RPC_URL || "";
-const PRIVATE_KEY = process.env.PRIVATE_KEY || "";
+const PRIVATE_KEY = process.env.PRIVATE_KEY || "0x0000000000000000000000000000000000000000000000000000000000000001";
 
 /** @type import('hardhat/config').HardhatUserConfig */
 module.exports = {
@@ -17,21 +16,14 @@ module.exports = {
     },
   },
   networks: {
-    hardhat: {
-      chainId: 31337,
+    hardhat: {},
+    sepolia: {
+      url: process.env.SEPOLIA_RPC_URL || "",
+      accounts: [PRIVATE_KEY],
     },
-    localhost: {
-      url: "http://127.0.0.1:8545",
-      chainId: 31337,
+    amoy: {
+      url: process.env.AMOY_RPC_URL || "",
+      accounts: [PRIVATE_KEY],
     },
-    ...(SEPOLIA_RPC_URL && PRIVATE_KEY
-      ? {
-          sepolia: {
-            url: SEPOLIA_RPC_URL,
-            accounts: [PRIVATE_KEY],
-            chainId: 11155111,
-          },
-        }
-      : {}),
   },
 };
