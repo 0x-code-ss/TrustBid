@@ -1,0 +1,7 @@
+Name: Yug Singh
+College: MNNIT Allahabad
+Roll Number: mnnita20263325
+Branch: CSE (Computer Science)
+Year: 1st Year
+GitHub Username: yugkartik007
+One Line About Yourself: 1st-year CSE undergrad at MNNIT Allahabad exploring blockchain and open source.
