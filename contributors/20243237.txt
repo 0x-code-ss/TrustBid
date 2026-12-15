@@ -1,0 +1,7 @@
+Name: Rishi Raj Jaiswal
+College: MNNIT Allahabad
+Roll Number: 20243237
+Branch: CSE
+Year: 3rd Year
+GitHub Username: Rishi-0904
+One Line About Yourself: Interested in DSA, WebDev, AI-ML, Agentic AI.
