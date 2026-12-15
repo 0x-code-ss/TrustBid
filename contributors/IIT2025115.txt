@@ -1,0 +1,7 @@
+Name: Aadit Kumar
+College: Indian Institute of Information Technology Allahabad
+Roll Number: IIT2025115
+Branch: Information Technology 
+Year: 2026
+GitHub Username: aadittk
+One Line About Yourself: I am an enthusiastic student interested in software development and open-source contributions.
