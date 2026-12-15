@@ -1,0 +1,13 @@
+Name: Abir Agarwal
+
+College: SRM Institute of Science and Technology
+
+Roll Number: RA2511026010284
+
+Branch: B.Tech CSE (AI/ML)
+
+Year: 2nd Year
+
+GitHub Username: AbirAgarwal
+
+One Line About Yourself: An aspiring AI/ML engineer passionate about building practical software solutions, exploring open-source projects, and learning through real-world contributions.
