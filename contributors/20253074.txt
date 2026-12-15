@@ -1,0 +1,7 @@
+Name: Jaynil Baman
+College: MNNIT Allahabad
+Roll Number: 20253074
+Branch: CSE
+Year: 2nd Year
+GitHub Username: bamanjaynil
+One Line About Yourself: 2nd-year CSE student interested in systems programming, smart contracts, and open-source development.
