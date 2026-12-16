@@ -1,0 +1,7 @@
+Name: Sushant Ravi
+College: Swaminarayan University, Kalol
+Roll Number: SUK250054CE053
+Branch: Computer Engineering
+Year: 2nd Year
+GitHub Username: Sushant-Ravi14
+One Line About Yourself: Passionate about AI, technology and open-source development.
