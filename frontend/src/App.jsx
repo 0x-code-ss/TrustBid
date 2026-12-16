@@ -49,18 +49,18 @@ export default function App() {
 
 const shellStyles = `
   :root {
-    --bg: light-dark(#effaf2, #080f1d);
-    --surface: light-dark(#fff, #101b30);
-    --header: light-dark(#fff, #0f172a);
-    --field: light-dark(#f8fdf9, #070b14);
-    --text: light-dark(#15342a, #e2e8f0);
-    --text-h: light-dark(#0d3022, #f8fafc);
-    --muted: light-dark(#456455, #aab9ce);
-    --border: light-dark(#bfdccb, #24324d);
-    --accent: light-dark(#087443, #38bdf8);
-    --hover: light-dark(#065b35, #7dd3fc);
-    --on-accent: light-dark(#fff, #061526);
-    --tint: light-dark(#dcf7e6, #102c43);
+    --bg: light-dark(#effaf2, #091a13);
+    --surface: light-dark(#fff, #12291f);
+    --header: light-dark(#fff, #0e231a);
+    --field: light-dark(#f8fdf9, #081810);
+    --text: light-dark(#15342a, #e1f3e8);
+    --text-h: light-dark(#0d3022, #f6fff9);
+    --muted: light-dark(#456455, #afcdbb);
+    --border: light-dark(#bfdccb, #315542);
+    --accent: light-dark(#087443, #70e6a3);
+    --hover: light-dark(#065b35, #99f3bf);
+    --on-accent: light-dark(#fff, #082416);
+    --tint: light-dark(#dcf7e6, #1a4330);
     --error: light-dark(#b42318, #ff9a97);
     font-size: 16px;
     line-height: 1.5;
@@ -115,7 +115,7 @@ const shellStyles = `
     background: var(--field);
     color: var(--text);
     font: inherit;
-    border: 1px solid light-dark(#81aa94, #536985);
+    border: 1px solid light-dark(#81aa94, #628c75);
     border-radius: 8px;
   }
   .sealed-bid input[aria-invalid="true"] { border-color: var(--error); }
