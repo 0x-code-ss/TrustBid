@@ -6,7 +6,7 @@ export default function EventTimeline({ events = [] }) {
     <div className="panel">
       <h3 style={{ marginTop: 0 }}>Auditable On-Chain Event History</h3>
       {events.length === 0 ? (
-        <p style={{ color: "#94a3b8", margin: 0 }}>
+        <p>
           Pending: Query AuctionCreated, BidCommitted, BidRevealed, and Settlement events.
         </p>
       ) : (

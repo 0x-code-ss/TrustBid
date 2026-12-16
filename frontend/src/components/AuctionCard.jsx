@@ -9,20 +9,20 @@ export default function AuctionCard({ auction }) {
     <div className="panel" style={{ marginBottom: 0, display: "flex", flexDirection: "column", gap: 10 }}>
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
         <PhaseBadge phase={auction.phase} />
-        <span style={{ fontSize: "0.75rem", color: "#94a3b8", fontFamily: "monospace" }}>
+        <span style={{ fontSize: "0.75rem", color: "var(--muted)", fontFamily: "monospace" }}>
           ipfs://{auction.cid}
         </span>
       </div>
       <h3 style={{ margin: 0 }}>{auction.title}</h3>
-      <div style={{ fontSize: "0.82rem", color: "#94a3b8" }}>
+      <div style={{ fontSize: "0.82rem", color: "var(--muted)" }}>
         NFT #{auction.tokenId} • Seller {auction.seller}
       </div>
       <div style={{ display: "flex", justifyContent: "space-between", fontSize: "0.85rem" }}>
-        <span style={{ color: "#94a3b8" }}>Starting Price</span>
+        <span style={{ color: "var(--muted)" }}>Starting Price</span>
         <strong>{auction.startPrice}</strong>
       </div>
       <div style={{ display: "flex", justifyContent: "space-between", fontSize: "0.85rem" }}>
-        <span style={{ color: "#94a3b8" }}>Min Deposit</span>
+        <span style={{ color: "var(--muted)" }}>Min Deposit</span>
         <strong>{auction.minDeposit}</strong>
       </div>
       <Link
