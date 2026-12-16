@@ -1,0 +1,7 @@
+Name: Nitish Mittal
+College: MNNIT Allahabad
+Roll Number: 20255057
+Branch: EE
+Year: 2nd Year
+GitHub Username: nitishmittal2007-maker
+One Line About Yourself: Passionate about building scalable software, solving problems with code, and learning through open-source collaboration.
