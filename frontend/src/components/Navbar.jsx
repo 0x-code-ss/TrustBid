@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link, NavLink, useLocation, useMatch } from "react-router-dom";
 
-export default function Navbar() {
+export default function Navbar({ theme, onToggleTheme }) {
   const { pathname } = useLocation();
   const auction = useMatch("/auction/:id");
   const [open, setOpen] = useState(false);
@@ -14,10 +14,27 @@ export default function Navbar() {
         <Link className="brand" to="/" onClick={close}>
           <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
             <path d="M16 2 29 7v8c0 7-6 12-13 15C9 27 3 22 3 15V7Z" fill="currentColor" />
-            <path d="M10 11h12m-6 0v11" stroke="#080f1d" strokeWidth="3.5" strokeLinecap="round" />
+            <path d="M10 11h12m-6 0v11" stroke="var(--on-accent)" strokeWidth="3.5" strokeLinecap="round" />
           </svg>
           TrustBid
         </Link>
+        <button
+          type="button"
+          className="theme-toggle"
+          aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}
+          onClick={onToggleTheme}
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+            {theme === "dark" ? (
+              <>
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" />
+              </>
+            ) : (
+              <path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z" />
+            )}
+          </svg>
+        </button>
         <button className="btn-primary wallet" type="button" disabled title="Wallet connection coming soon">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
             <path d="M20 8V5H5a2 2 0 0 0 0 4h16v12H5a2 2 0 0 1-2-2V7m18 6h-5v4h5" />
@@ -49,14 +66,14 @@ export default function Navbar() {
 }
 
 const navStyles = `
-  .site-header { background: #0f172a; border-bottom: 1px solid var(--border); }
+  .site-header { background: var(--header); border-bottom: 1px solid var(--border); }
   .topbar, .brand, #primary { display: flex; align-items: center; }
   .topbar { min-height: 76px; gap: 20px; justify-content: space-between; }
-  .brand { gap: 8px; color: #f8fafc; font-size: 22px; font-weight: 800; letter-spacing: -0.7px; text-decoration: none; }
+  .brand { gap: 8px; color: var(--text-h); font-size: 22px; font-weight: 800; letter-spacing: -0.7px; text-decoration: none; }
   .brand svg { color: var(--accent); }
   #primary { gap: clamp(14px, 2vw, 32px); }
   #primary a {
-    color: #b3c2d8;
+    color: var(--muted);
     padding: 26px 0 23px;
     font-size: 14px;
     font-weight: 600;
@@ -65,28 +82,37 @@ const navStyles = `
   }
   #primary a:hover, #primary a.active { color: var(--accent); }
   #primary a.active { border-color: currentColor; }
-  .wallet { order: 1; }
+  .theme-toggle, .menu-toggle {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: transparent;
+    color: var(--text);
+    cursor: pointer;
+  }
+  .theme-toggle:hover, .menu-toggle:hover { color: var(--accent); background: var(--tint); }
+  .theme-toggle { order: 1; margin-left: auto; }
+  .wallet { order: 2; }
   .menu-toggle { display: none; }
-  @media (max-width: 960px) {
+  #primary { margin-left: auto; }
+  @media (max-width: 1040px) {
     .topbar { flex-wrap: wrap; gap: 8px; padding-block: 12px; min-height: 68px; }
     .brand { font-size: 18px; gap: 4px; }
     .brand svg { width: 26px; }
-    .wallet { font-size: 12px; padding: 11px 10px; margin-left: auto; }
-    .menu-toggle {
-      order: 2;
-      display: grid;
-      place-items: center;
-      width: 44px;
-      height: 44px;
-      border: 1px solid var(--border);
-      border-radius: 9px;
-      background: transparent;
-      color: var(--text);
-      cursor: pointer;
-    }
-    #primary { display: none; order: 3; width: 100%; }
+    .wallet { font-size: 12px; padding: 11px 10px; }
+    .menu-toggle { display: grid; order: 3; }
+    #primary { display: none; order: 4; width: 100%; }
     #primary.expanded { display: grid; gap: 4px; }
     #primary a { padding: 12px; border: 0; border-left: 3px solid transparent; }
-    #primary a.active { background: #102c43; }
+    #primary a.active { background: var(--tint); }
+  }
+  @media (max-width: 420px) {
+    .topbar { gap: 5px; }
+    .wallet svg { display: none; }
+    .wallet { padding-inline: 7px; }
+    .brand { font-size: 16px; }
   }
 `;
