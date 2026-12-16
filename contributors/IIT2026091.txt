@@ -1,0 +1,7 @@
+Name: Yug Patni
+College: Indian Institute of Information Technology (IIIT) Allahabad
+Roll Number: IIT2026091
+Branch: Information Technology
+Year: 1st Year (2026 Batch)
+GitHub Username: yugpatni2612-bit
+One Line About Yourself: First-year IT student at IIIT Allahabad exploring competitive programming, app development, and open-source through OpenCode '26.
