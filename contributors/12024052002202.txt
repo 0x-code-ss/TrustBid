@@ -1,0 +1,7 @@
+Name: Anushka Ghosh
+College: Institute of Engineering and Management, Kolkata
+Roll Number: 197
+Branch: CSE
+Year: 3rd
+GitHub Username: Code-0ne
+One Line About Yourself: Third-year CSE student at IEM Salt Lake, passionate about software development, AI/ML, and exploring innovative technologies to solve real-world problems.
